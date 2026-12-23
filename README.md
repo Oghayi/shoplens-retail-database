@@ -180,7 +180,7 @@ ShopLens/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Oghayi/shoplens-retail-database.git
 cd shoplens-retail-database
 ```
 
@@ -227,10 +227,3 @@ Although the project demonstrates fundamental relational database concepts, some
 - Develop interactive dashboards using Power BI.
 - Perform more advanced customer and sales analysis.
 
-## Internship
-
-This project was built during the remote [SQL internship](https://www.skill-me-intern.in/internships/sql-databases?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
-
-[![SkillMe SQL internship](https://img.shields.io/static/v1?label=SkillMe&message=SQL%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=2461)
-
-Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=2461
